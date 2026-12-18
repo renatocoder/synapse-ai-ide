@@ -1,6 +1,12 @@
-# Synapse AI IDE
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img alt="Synapse AI IDE" src="./assets/hero-dark.svg" width="100%">
+</picture>
 
-Estúdio desktop para orquestração multi-modelo, memória RAG local e execução de workflows paralelos em DAG, desenvolvido em Electron, React e TypeScript.
+<br>
+
+Ambiente desktop para orquestração multi-modelo, memória persistente com RAG local sob orçamento de tokens e execução paralela de fluxos de trabalho em DAG, integrado a cofres Markdown (Obsidian) e modelos locais via Ollama.
 
 ## Funcionalidades
 
